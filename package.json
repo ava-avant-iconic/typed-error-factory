@@ -1,0 +1,42 @@
+{
+  "name": "typed-error-factory",
+  "version": "1.0.0",
+  "description": "Lightweight TypeScript factory for creating typed, structured error classes with codes, context, cause chaining, serialization, and type guards. Zero dependencies.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "lint": "tsc --noEmit",
+    "test": "jest --coverage",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "error",
+    "typed-errors",
+    "error-handling",
+    "typescript",
+    "error-factory",
+    "structured-errors",
+    "error-codes",
+    "type-guards"
+  ],
+  "author": "AVA-ANT-ICONIC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ava-avant-iconic/typed-error-factory"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
